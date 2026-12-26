@@ -1,0 +1,6 @@
+public static boolean checkText(String word) {
+    String clean = word.toLowerCase();
+    for (int i = 0; i < clean.length() / 2; i++)
+        if (clean.charAt(i) != clean.charAt(clean.length() - 1 - i)) return false;
+    return true;
+}
